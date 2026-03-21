@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bq8k5jmrwjs4a"]
+
+[ext_resource type="Script" uid="uid://d1a3owtn84aex" path="res://main.gd" id="1_ig7tw"]
+
+[node name="Background" type="Node2D" unique_id=1907996417]
+position = Vector2(231, 344)
+script = ExtResource("1_ig7tw")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=718909229]
+offset_left = -231.0
+offset_top = -344.0
+offset_right = 489.0
+offset_bottom = 936.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 2
+color = Color(0.06136909, 0.0613691, 0.06136909, 1)

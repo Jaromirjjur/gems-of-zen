@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://be6w4dstn23oy"]
+
+[ext_resource type="Script" uid="uid://dd2xmypeu1u24" path="res://sprite_2d.gd" id="2_epypp"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_wtcfe"]
+load_path = "res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex"
+
+[node name="Sprite2D" type="Sprite2D" unique_id=1069127997]
+position = Vector2(903, 334)
+texture = SubResource("CompressedTexture2D_wtcfe")
+script = ExtResource("2_epypp")
